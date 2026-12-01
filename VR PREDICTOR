@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VR PREDICTOR</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090d18;color:white;font-family:Arial,sans-serif}
+header{background:#111b32;padding:25px 18px;text-align:center}
+.logo{font-size:28px;font-weight:bold;color:#27e5a0}
+main{padding:20px;max-width:480px;margin:auto}
+.card{background:#17233b;padding:20px;border-radius:16px;margin:16px 0}
+h2{color:#27e5a0}
+button{background:#27e5a0;border:0;padding:14px;border-radius:9px;font-weight:bold;width:100%;margin-top:12px}
+input{width:100%;padding:13px;margin:8px 0;border-radius:8px;border:0}
+.muted{color:#aab5cc;font-size:14px}
+.price{font-size:30px;font-weight:bold}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">VR PREDICTOR</div>
+<p>Football Statistics & Analysis</p>
+</header>
+<main>
+<div class="card">
+<h2>Welcome to VR PREDICTOR</h2>
+<p>Football analysis, match statistics and insights.</p>
+</div>
+<div class="card">
+<h2>Create your account</h2>
+<input placeholder="Full name">
+<input type="email" placeholder="Email address">
+<input type="password" placeholder="Create password">
+<button onclick="alert('Registration demo. Account service coming soon.')">SIGN UP</button>
+</div>
+<div class="card">
+<h2>Premium Membership</h2>
+<div class="price">KSh 300 <span class="muted">/ month</span></div>
+<p>Access premium football analysis.</p>
+<button onclick="alert('Secure M-Pesa payment integration coming soon.')">CONTINUE TO PAYMENT</button>
+<p class="muted">Payments will be verified securely before membership activation.</p>
+</div>
+<div class="card">
+<h2>Football Dashboard</h2>
+<p>Match statistics and analysis</p>
+<p>Prediction history</p>
+<p>Premium membership status</p>
+</div>
+<p class="muted" style="text-align:center">© 2026 VR PREDICTOR</p>
+</main>
+</body>
+</html>
