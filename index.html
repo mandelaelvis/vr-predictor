@@ -90,5 +90,109 @@ VR PREDICTOR © 2026<br>
 Football analysis. Make informed decisions.
 </footer>
 <!-- Refresh VR PREDICTOR website -->
+
+<style>
+.vr-dashboard {
+  background: #111;
+  color: white;
+  padding: 20px;
+  border-radius: 16px;
+  font-family: Arial, sans-serif;
+  margin-top: 25px;
+}
+.vr-dashboard h2 {
+  color: #d4af37;
+  text-align: center;
+}
+.vr-dashboard p {
+  text-align: center;
+  color: #ccc;
+}
+.vr-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.vr-item {
+  background: #242424;
+  border: 1px solid #8b7026;
+  border-radius: 12px;
+  padding: 18px 10px;
+  color: white;
+  text-align: center;
+  cursor: pointer;
+}
+.vr-item strong {
+  display: block;
+  color: #d4af37;
+  margin-bottom: 7px;
+}
+.vr-content {
+  margin-top: 16px;
+  padding: 15px;
+  background: #202020;
+  border-radius: 12px;
+  display: none;
+}
+.vr-content.active {
+  display: block;
+}
+</style>
+
+<section class="vr-dashboard">
+  <h2>VR PREDICTOR</h2>
+  <p>THE FUTURE OF FOOTBALL ANALYSIS</p>
+
+  <div class="vr-grid">
+    <button class="vr-item" onclick="vrShow('home')">
+      <strong>🏠 HOME</strong>
+      Dashboard overview
+    </button>
+    <button class="vr-item" onclick="vrShow('fixtures')">
+      <strong>📅 FIXTURES</strong>
+      Upcoming matches
+    </button>
+    <button class="vr-item" onclick="vrShow('analysis')">
+      <strong>📊 MATCH ANALYSIS</strong>
+      Team statistics
+    </button>
+    <button class="vr-item" onclick="vrShow('profile')">
+      <strong>👤 MY PROFILE</strong>
+      Account settings
+    </button>
+  </div>
+
+  <div id="vr-home" class="vr-content active">
+    <h3>Welcome to VR PREDICTOR</h3>
+    <p>Explore football statistics, fixtures and educational match analysis.</p>
+  </div>
+
+  <div id="vr-fixtures" class="vr-content">
+    <h3>Football Fixtures</h3>
+    <p>Upcoming fixtures and match results will appear here when a data source is connected.</p>
+  </div>
+
+  <div id="vr-analysis" class="vr-content">
+    <h3>Match Analysis</h3>
+    <p>Explore team form, historical results, goals and performance statistics.</p>
+  </div>
+
+  <div id="vr-profile" class="vr-content">
+    <h3>My Profile</h3>
+    <p>Account registration and secure phone verification will require a backend service.</p>
+  </div>
+</section>
+
+<script>
+function vrShow(section) {
+  document.querySelectorAll('.vr-content').forEach(function(item) {
+    item.classList.remove('active');
+  });
+
+  const selected = document.getElementById('vr-' + section);
+  if (selected) selected.classList.add('active');
+}
+</script>
+
 </body>
 </html>
