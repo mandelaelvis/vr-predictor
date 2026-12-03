@@ -194,5 +194,94 @@ function vrShow(section) {
 }
 </script>
 
+<style>
+.vr-register {
+  background: #171717;
+  color: white;
+  border: 1px solid #d4af37;
+  border-radius: 16px;
+  padding: 22px;
+  margin: 20px 0;
+  font-family: Arial, sans-serif;
+}
+.vr-register h2 {
+  color: #d4af37;
+  text-align: center;
+}
+.vr-register input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #b89532;
+  background: #252525;
+  color: white;
+}
+.vr-register button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  background: #d4af37;
+  color: #111;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+}
+.vr-register small {
+  color: #ccc;
+}
+</style>
+
+<section class="vr-register">
+  <h2>CREATE YOUR ACCOUNT</h2>
+  <p>Join VR PREDICTOR</p>
+
+  <label for="vr-phone">Phone number</label>
+  <input id="vr-phone" type="tel"
+    placeholder="+254 7XX XXX XXX"
+    autocomplete="tel">
+
+  <button type="button" onclick="vrRequestCode()">
+    SEND VERIFICATION CODE
+  </button>
+
+  <div id="vr-otp-area" hidden>
+    <label for="vr-otp">SMS verification code</label>
+    <input id="vr-otp" type="text"
+      inputmode="numeric"
+      maxlength="6"
+      placeholder="Enter your 6-digit code">
+    <button type="button" onclick="vrVerifyCode()">
+      VERIFY NUMBER
+    </button>
+  </div>
+
+  <p id="vr-register-message" role="status"></p>
+  <small>This is a demonstration screen. No real SMS is sent or verified yet.</small>
+</section>
+
+<script>
+function vrRequestCode() {
+  const phone = document.getElementById('vr-phone').value.trim();
+  const message = document.getElementById('vr-register-message');
+
+  if (!/^\+?[0-9\s-]{9,16}$/.test(phone)) {
+    message.textContent = 'Please enter a valid phone number.';
+    return;
+  }
+
+  document.getElementById('vr-otp-area').hidden = false;
+  message.textContent =
+    'Registration screen ready. Real SMS delivery requires a secure backend.';
+}
+
+function vrVerifyCode() {
+  document.getElementById('vr-register-message').textContent =
+    'Real verification is not connected yet. Please wait for backend integration.';
+}
+</script>
+
+
 </body>
 </html>
