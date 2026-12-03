@@ -282,6 +282,96 @@ function vrVerifyCode() {
 }
 </script>
 
+<!-- VR PREDICTOR FIREBASE PHONE AUTHENTICATION -->
+<script type="module">
+import { initializeApp } from
+  "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
+
+import {
+  getAuth,
+  RecaptchaVerifier,
+  signInWithPhoneNumber
+} from
+  "https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js";
+
+// Replace these placeholders with your Firebase Web App Config.
+const firebaseConfig = {
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_AUTH_DOMAIN",
+  projectId: "vr-predictor",
+  storageBucket: "YOUR_STORAGE_BUCKET",
+  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+  appId: "YOUR_APP_ID"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+
+let confirmationResult = null;
+let recaptchaVerifier = null;
+
+window.vrSendRealCode = async function () {
+  const phone = document.getElementById("vr-phone").value.trim();
+  const message = document.getElementById("vr-register-message");
+
+  if (!/^\+[1-9]\d{7,14}$/.test(phone)) {
+    message.textContent =
+      "Enter your number with country code, e.g. +2547XXXXXXXX.";
+    return;
+  }
+
+  try {
+    if (!recaptchaVerifier) {
+      recaptchaVerifier = new RecaptchaVerifier(
+        auth,
+        "vr-recaptcha-container",
+        { size: "normal" }
+      );
+      await recaptchaVerifier.render();
+    }
+
+    confirmationResult = await signInWithPhoneNumber(
+      auth, phone, recaptchaVerifier
+    );
+
+    document.getElementById("vr-otp-area").hidden = false;
+    message.textContent = "Verification SMS sent.";
+  } catch (error) {
+    console.error(error);
+    message.textContent =
+      "Could not send SMS. Check configuration and Firebase settings.";
+    if (recaptchaVerifier) {
+      await recaptchaVerifier.clear();
+      recaptchaVerifier = null;
+    }
+  }
+};
+
+window.vrVerifyRealCode = async function () {
+  const code = document.getElementById("vr-otp").value.trim();
+  const message = document.getElementById("vr-register-message");
+
+  if (!confirmationResult || !/^\d{6}$/.test(code)) {
+    message.textContent = "Enter the six-digit SMS code.";
+    return;
+  }
+
+  try {
+    const result = await confirmationResult.confirm(code);
+    message.textContent =
+      "Phone verified. Your account is authenticated.";
+    console.log("Authenticated user:", result.user.uid);
+  } catch (error) {
+    console.error(error);
+    message.textContent =
+      "Verification failed. Check the code and try again.";
+  }
+};
+</script>
+
+<div id="vr-recaptcha-container"></div>
+<!-- END FIREBASE PHONE AUTHENTICATION -->
+
 
 </body>
 </html>
