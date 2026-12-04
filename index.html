@@ -1,429 +1,220 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VR PREDICTOR</title>
-<style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  background: #080808;
-  color: white;
-  font-family: Arial, sans-serif;
-  padding: 22px;
-}
-header {
-  text-align: center;
-  padding: 35px 10px;
-}
-h1 { color: #d4af37; font-size: 32px; }
-.tagline { color: #ccc; }
-.card {
-  background: #191919;
-  border: 1px solid #b89532;
-  border-radius: 14px;
-  padding: 22px;
-  margin-top: 20px;
-}
-h2 { color: #d4af37; }
-input {
-  width: 100%;
-  padding: 14px;
-  margin: 9px 0;
-  border-radius: 7px;
-  border: 1px solid #777;
-  background: #292929;
-  color: white;
-}
-button {
-  width: 100%;
-  padding: 15px;
-  margin-top: 12px;
-  background: #d4af37;
-  color: black;
-  font-weight: bold;
-  border: none;
-  border-radius: 8px;
-}
-footer {
-  text-align: center;
-  color: #aaa;
-  margin-top: 35px;
-  font-size: 12px;
-}
-</style>
-</head>
-<body>
-<header>
-<h1>VR PREDICTOR</h1>
-<p class="tagline">THE FUTURE OF FOOTBALL ANALYSIS</p>
-</header>
-
-<div class="card">
-<h2>Welcome</h2>
-<p>Football statistics and match analysis worldwide.</p>
-</div>
-
-<div class="card">
-<h2>Create Account</h2>
-<input type="text" placeholder="Full name">
-<input type="email" placeholder="Email address">
-<input type="password" placeholder="Create password">
-<button onclick="alert('Registration system coming soon!')">
-SIGN UP
-</button>
-</div>
-
-<div class="card">
-<h2>Premium Membership</h2>
-<h1>KSh 300 / Month</h1>
-<p>Access premium football analysis.</p>
-<button onclick="alert('Secure M-Pesa payment integration coming soon!')">
-GET PREMIUM
-</button>
-</div>
-
-<footer>
-VR PREDICTOR © 2026<br>
-Football analysis. Make informed decisions.
-</footer>
-<!-- Refresh VR PREDICTOR website -->
-
-<style>
-.vr-dashboard {
-  background: #111;
-  color: white;
-  padding: 20px;
-  border-radius: 16px;
-  font-family: Arial, sans-serif;
-  margin-top: 25px;
-}
-.vr-dashboard h2 {
-  color: #d4af37;
-  text-align: center;
-}
-.vr-dashboard p {
-  text-align: center;
-  color: #ccc;
-}
-.vr-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
-}
-.vr-item {
-  background: #242424;
-  border: 1px solid #8b7026;
-  border-radius: 12px;
-  padding: 18px 10px;
-  color: white;
-  text-align: center;
-  cursor: pointer;
-}
-.vr-item strong {
-  display: block;
-  color: #d4af37;
-  margin-bottom: 7px;
-}
-.vr-content {
-  margin-top: 16px;
-  padding: 15px;
-  background: #202020;
-  border-radius: 12px;
-  display: none;
-}
-.vr-content.active {
-  display: block;
-}
-</style>
-
-<section class="vr-dashboard">
-  <h2>VR PREDICTOR</h2>
-  <p>THE FUTURE OF FOOTBALL ANALYSIS</p>
-
-  <div class="vr-grid">
-    <button class="vr-item" onclick="vrShow('home')">
-      <strong>🏠 HOME</strong>
-      Dashboard overview
-    </button>
-    <button class="vr-item" onclick="vrShow('fixtures')">
-      <strong>📅 FIXTURES</strong>
-      Upcoming matches
-    </button>
-    <button class="vr-item" onclick="vrShow('analysis')">
-      <strong>📊 MATCH ANALYSIS</strong>
-      Team statistics
-    </button>
-    <button class="vr-item" onclick="vrShow('profile')">
-      <strong>👤 MY PROFILE</strong>
-      Account settings
-    </button>
-  </div>
-
-  <div id="vr-home" class="vr-content active">
-    <h3>Welcome to VR PREDICTOR</h3>
-    <p>Explore football statistics, fixtures and educational match analysis.</p>
-  </div>
-
-  <div id="vr-fixtures" class="vr-content">
-    <h3>Football Fixtures</h3>
-    <p>Upcoming fixtures and match results will appear here when a data source is connected.</p>
-  </div>
-
-  <div id="vr-analysis" class="vr-content">
-    <h3>Match Analysis</h3>
-    <p>Explore team form, historical results, goals and performance statistics.</p>
-  </div>
-
-<div id="vr-profile" class="vr-content">
-  <h3>MY PROFILE</h3>
-
-  <div class="vr-profile-card">
-    <div class="vr-avatar">
-  <img id="vr-profile-photo" hidden alt="Profile photo">
-  <span id="vr-avatar-text">VR</span>
-</div>
-
-<input
-  type="file"
-  id="vr-photo-upload"
-  accept="image/*"
->
-    <h2>VR PREDICTOR USER</h2>
-    <p>Football Analysis Member</p>
-    <span class="vr-status">ACCOUNT PROFILE</span>
-  </div>
-
-  <div class="vr-profile-details">
-    <p><strong>Platform:</strong> VR PREDICTOR</p>
-    <p><strong>Membership:</strong> Standard</p>
-    <p><strong>Phone status:</strong> Not verified</p>
-    <p><strong>Language:</strong> English</p>
-  </div>
-
-  <button type="button" onclick="alert('Profile editing coming soon!')">
-    EDIT PROFILE
-  </button>
-</div>
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<meta name="theme-color" content="#080808">  
+<link rel="manifest" href="./manifest.webmanifest">  
+<link rel="apple-touch-icon" href="./icons/icon-192.png">  
+<meta name="mobile-web-app-capable" content="yes">  
+<meta name="apple-mobile-web-app-capable" content="yes">  
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">  
+<title>VR PREDICTOR | The Future of Football Analysis</title>  
+<style>  
+:root{--gold:#d4af37;--gold2:#f4dc86;--bg:#080808;--panel:#151515;--panel2:#202020;--muted:#bdbdbd;--line:#59491d}  
+*{box-sizing:border-box}  
+body{margin:0;background:radial-gradient(circle at top,#211b0b 0,#080808 38%);color:#f7f4e9;font-family:Arial,Helvetica,sans-serif;min-height:100vh}  
+button,input{font:inherit}  
+button{cursor:pointer}  
+.app{width:min(100%,920px);margin:auto;padding:18px}  
+header{text-align:center;padding:25px 10px 18px}  
+.brand-mark{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;border:2px solid var(--gold2);border-radius:50%;color:var(--gold2);font-weight:900;font-size:21px;box-shadow:0 0 22px #d4af3744;margin-bottom:8px}  
+h1{margin:4px 0;color:var(--gold);font-size:clamp(27px,6vw,38px);letter-spacing:1.5px}  
+.tagline{color:#ddd;font-size:12px;letter-spacing:2px;margin:7px 0}  
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:16px 0}  
+.pill{border:1px solid var(--line);background:#17140b;color:var(--gold2);border-radius:99px;padding:8px 12px;font-size:12px}  
+.lang{width:auto;margin:0;padding:9px 12px;background:#252015;color:var(--gold2);border:1px solid var(--line);border-radius:9px}  
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:16px 0}  
+nav button,.action{background:linear-gradient(180deg,#292313,#17140d);border:1px solid #806a29;color:#f5e7b5;border-radius:12px;padding:13px 8px;font-weight:700}  
+nav button.active{background:var(--gold);color:#111;border-color:var(--gold2)}  
+main{background:#101010;border:1px solid var(--line);border-radius:18px;padding:clamp(16px,4vw,26px);box-shadow:0 12px 35px #0008}  
+.page{display:none}.page.active{display:block}  
+h2{color:var(--gold);margin:0 0 12px;font-size:22px}  
+h3{margin:0 0 8px;color:#f5e7b5}  
+p{line-height:1.55;color:#d0d0d0}  
+.hero{background:linear-gradient(135deg,#211b0b,#121212 65%);border:1px solid #6f5a21;border-radius:16px;padding:22px;margin-bottom:16px}  
+.hero .eyebrow{color:var(--gold2);font-size:11px;letter-spacing:2px;font-weight:bold}  
+.hero h2{font-size:clamp(23px,5vw,32px);margin-top:9px}  
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}  
+.tile,.panel{background:var(--panel2);border:1px solid #39301a;border-radius:13px;padding:16px}  
+.tile strong{display:block;color:var(--gold2);margin-bottom:6px}  
+.tile span{font-size:13px;color:#ccc}  
+.note{border-left:3px solid var(--gold);padding:10px 13px;background:#1b180f;border-radius:5px;color:#ddd;font-size:13px}  
+.empty{border:1px dashed #76612b;border-radius:12px;padding:18px;text-align:center;color:#ccc;background:#15130e}  
+.profile-head{text-align:center;padding:8px 0 18px}  
+.avatar{width:112px;height:112px;border-radius:50%;margin:0 auto 12px;background:linear-gradient(135deg,#fff0ae,#d4af37,#8e6c13);border:3px solid #fff0b3;box-shadow:0 0 22px #d4af3766;display:flex;align-items:center;justify-content:center;overflow:hidden;color:#111;font-size:35px;font-weight:900}  
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}  
+.profile-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}  
+.action{width:100%;margin:0}  
+.action.secondary{background:#222;color:#f4dc86}  
+.file-label{display:block;text-align:center;padding:12px;border:1px dashed #8a702a;border-radius:10px;color:#f4dc86;margin:12px 0;cursor:pointer}  
+.file-label input{display:none}  
+.details{display:grid;gap:9px}  
+.detail{display:flex;justify-content:space-between;gap:12px;padding:12px;background:#1c1c1c;border-radius:9px}  
+.detail span:first-child{color:#aaa}.detail strong{color:#f3df9d;text-align:right}  
+footer{text-align:center;color:#888;font-size:12px;padding:22px 8px}  
+.small{font-size:12px;color:#aaa}  
+button:focus-visible,input:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}  
+@media(max-width:520px){.app{padding:12px}nav{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.topline{align-items:flex-start}.detail{font-size:13px}}  
+</style>  
+</head>  
+<body>  
+<div class="app">  
+<header>  
+  <div class="brand-mark">VR</div>  
+  <h1>VR PREDICTOR</h1>  
+  <p class="tagline" data-en="THE FUTURE OF FOOTBALL ANALYSIS" data-sw="MUSTAKABALI WA UCHAMBUZI WA SOKA">THE FUTURE OF FOOTBALL ANALYSIS</p>  
+</header>  <div class="topline">  
+  <span class="pill" data-en="FOOTBALL DATA & LEARNING" data-sw="TAKWIMU NA ELIMU YA SOKA">FOOTBALL DATA &amp; LEARNING</span>  
+  <button class="lang" id="languageToggle" type="button">Kiswahili</button>  
+</div>  <nav aria-label="Main navigation">  
+  <button class="active" data-page="home" type="button">⌂ <span data-en="HOME" data-sw="NYUMBANI">HOME</span></button>  
+  <button data-page="fixtures" type="button">▦ <span data-en="FIXTURES" data-sw="MECHI">FIXTURES</span></button>  
+  <button data-page="analysis" type="button">▤ <span data-en="ANALYSIS" data-sw="UCHAMBUZI">ANALYSIS</span></button>  
+  <button data-page="profile" type="button">◉ <span data-en="PROFILE" data-sw="WASIFU">PROFILE</span></button>  
+</nav>  <main>  
+<section class="page active" id="home">  
+  <div class="hero">  
+    <div class="eyebrow">VIZO RAY COMPANY PRESENTS</div>  
+    <h2 data-en="See the game beyond the score." data-sw="Ona mchezo zaidi ya matokeo.">See the game beyond the score.</h2>  
+    <p data-en="Explore football facts, team performance and match trends through clear, educational analysis." data-sw="Chunguza ukweli wa soka, kiwango cha timu na mwenendo wa mechi kupitia uchambuzi wa kielimu.">Explore football facts, team performance and match trends through clear, educational analysis.</p>  
+  </div>  
+  <div class="grid">  
+    <div class="tile"><strong>01 · <span data-en="Fixtures" data-sw="Ratiba">Fixtures</span></strong><span data-en="Browse match schedules when a data source is connected." data-sw="Angalia ratiba za mechi chanzo cha data kitakapounganishwa.">Browse match schedules when a data source is connected.</span></div>  
+    <div class="tile"><strong>02 · <span data-en="Team form" data-sw="Kiwango cha timu">Team form</span></strong><span data-en="Learn how recent results are used to understand performance." data-sw="Jifunze jinsi matokeo ya hivi karibuni yanavyosaidia kuelewa kiwango.">Learn how recent results are used to understand performance.</span></div>  
+    <div class="tile"><strong>03 · <span data-en="Statistics" data-sw="Takwimu">Statistics</span></strong><span data-en="Understand goals, possession and historical records." data-sw="Elewa mabao, umiliki wa mpira na rekodi za zamani.">Understand goals, possession and historical records.</span></div>  
+    <div class="tile"><strong>04 · <span data-en="Learning" data-sw="Mafunzo">Learning</span></strong><span data-en="Build football knowledge with responsible analysis." data-sw="Jenga maarifa ya soka kupitia uchambuzi unaowajibika.">Build football knowledge with responsible analysis.</span></div>  
+  </div>  
+  <p class="note" data-en="Demo version: live fixtures and statistics will appear after a trusted football data source is connected. No results or predictions are invented." data-sw="Toleo la majaribio: ratiba na takwimu za moja kwa moja zitaonekana baada ya kuunganisha chanzo cha kuaminika. Matokeo au utabiri hautabuniwa.">Demo version: live fixtures and statistics will appear after a trusted football data source is connected. No results or predictions are invented.</p>  
+</section>  <section class="page" id="fixtures">  
+  <h2 data-en="Football fixtures" data-sw="Ratiba za soka">Football fixtures</h2>  
+  <p data-en="A live fixture feed has not been connected yet." data-sw="Chanzo cha ratiba za moja kwa moja bado hakijaunganishwa.">A live fixture feed has not been connected yet.</p>  
+  <div class="empty">  
+    <h3 data-en="Fixtures will appear here" data-sw="Ratiba zitaonekana hapa">Fixtures will appear here</h3>  
+    <p data-en="This space is ready for verified match schedules, kick-off times and final scores." data-sw="Sehemu hii iko tayari kwa ratiba zilizothibitishwa, muda wa kuanza na matokeo ya mwisho.">This space is ready for verified match schedules, kick-off times and final scores.</p>  
+  </div>  
+</section>  <section class="page" id="analysis">  
+  <h2 data-en="Educational match analysis" data-sw="Uchambuzi wa mechi kwa elimu">Educational match analysis</h2>  
+  <p data-en="Use these areas to understand how football performance is studied." data-sw="Tumia vipengele hivi kuelewa jinsi kiwango cha soka kinavyochambuliwa.">Use these areas to understand how football performance is studied.</p>  
+  <div class="grid">  
+    <div class="tile"><strong data-en="Recent form" data-sw="Kiwango cha hivi karibuni">Recent form</strong><span data-en="Review a team's recent results and consistency." data-sw="Chunguza matokeo ya hivi karibuni na uthabiti wa timu.">Review a team's recent results and consistency.</span></div>  
+    <div class="tile"><strong data-en="Goals" data-sw="Mabao">Goals</strong><span data-en="Compare goals scored and conceded over a defined period." data-sw="Linganisha mabao yaliyofungwa na kufungwa kwa kipindi maalum.">Compare goals scored and conceded over a defined period.</span></div>  
+    <div class="tile"><strong data-en="Head-to-head" data-sw="Historia ya kukutana">Head-to-head</strong><span data-en="Study historical meetings, with context and dates." data-sw="Jifunze historia ya mechi za timu hizo pamoja na tarehe.">Study historical meetings, with context and dates.</span></div>  
+    <div class="tile"><strong data-en="Match context" data-sw="Muktadha wa mechi">Match context</strong><span data-en="Consider competition, venue, availability and other factors." data-sw="Zingatia mashindano, uwanja, upatikanaji wa wachezaji na mambo mengine.">Consider competition, venue, availability and other factors.</span></div>  
+  </div>  
+  <p class="note" data-en="Analysis is informational and educational. Football outcomes are uncertain; no result is guaranteed." data-sw="Uchambuzi huu ni wa taarifa na elimu. Matokeo ya soka hayana uhakika; hakuna matokeo yanayohakikishwa.">Analysis is informational and educational. Football outcomes are uncertain; no result is guaranteed.</p>  
+</section>  <section class="page" id="profile">  
+  <h2 data-en="My profile" data-sw="Wasifu wangu">My profile</h2>  
+  <div class="profile-head">  
+    <div class="avatar" id="avatar"><span id="avatarInitials">VR</span></div>  
+    <h3 id="displayName">VR PREDICTOR USER</h3>  
+    <p class="small" data-en="Football analysis member" data-sw="Mwanachama wa uchambuzi wa soka">Football analysis member</p>  
+  </div>  
+  <label class="file-label">  
+    <span data-en="Choose profile photo" data-sw="Chagua picha ya wasifu">Choose profile photo</span>  
+    <input type="file" id="photoInput" accept="image/*">  
+  </label>  
+  <div class="profile-actions">  
+    <button class="action" id="editName" type="button" data-en="EDIT NAME" data-sw="BADILI JINA">EDIT NAME</button>  
+    <button class="action secondary" id="removePhoto" type="button" data-en="REMOVE PHOTO" data-sw="ONDOA PICHA">REMOVE PHOTO</button>  
+  </div>  
+  <div class="details">  
+    <div class="detail"><span data-en="Platform" data-sw="Jukwaa">Platform</span><strong>VR PREDICTOR</strong></div>  
+    <div class="detail"><span data-en="Profile" data-sw="Wasifu">Profile</span><strong data-en="On this device" data-sw="Kwenye kifaa hiki">On this device</strong></div>  
+    <div class="detail"><span data-en="Language" data-sw="Lugha">Language</span><strong id="languageValue">English</strong></div>  
+    <div class="detail"><span data-en="Account security" data-sw="Usalama wa akaunti">Account security</span><strong data-en="Demo profile" data-sw="Wasifu wa majaribio">Demo profile</strong></div>  
+  </div>  
+  <p class="small" data-en="Your profile name and photo are saved only in this browser on this device. A secure account system is not connected yet." data-sw="Jina na picha yako huhifadhiwa kwenye kivinjari hiki na kifaa hiki pekee. Mfumo salama wa akaunti bado haujaunganishwa.">Your profile name and photo are saved only in this browser on this device. A secure account system is not connected yet.</p>  
+</section>  
+</main>  
+<footer>VR PREDICTOR © 2026 · <span data-en="A Vizo Ray Company project" data-sw="Mradi wa Kampuni ya Vizo Ray">A Vizo Ray Company project</span></footer>  
+</div>  <script>  
+const pages = document.querySelectorAll('.page');  
+const navButtons = document.querySelectorAll('nav button');  
+navButtons.forEach(button => button.addEventListener('click', () => {  
+  navButtons.forEach(item => item.classList.remove('active'));  
+  button.classList.add('active');  
+  pages.forEach(page => page.classList.toggle('active', page.id === button.dataset.page));  
+}));  
   
-</section>
-
-<script>
-function vrShow(section) {
-  document.querySelectorAll('.vr-content').forEach(function(item) {
-    item.classList.remove('active');
-  });
-
-  const selected = document.getElementById('vr-' + section);
-  if (selected) selected.classList.add('active');
-}
-const photoUpload = document.getElementById("vr-photo-upload");
-
-photoUpload.addEventListener("change", function () {
-  const file = this.files[0];
-
-  if (!file) return;
-
-  if (!file.type.startsWith("image/")) {
-    alert("Please select an image.");
-    return;
-  }
-
-  const reader = new FileReader();
-
-  reader.onload = function (event) {
-    const photo = document.getElementById("vr-profile-photo");
-    const avatarText = document.getElementById("vr-avatar-text");
-
-    photo.src = event.target.result;
-    photo.hidden = false;
-    avatarText.hidden = true;
-  };
-
-  reader.readAsDataURL(file);
-});
-</script>
-
-<style>
-.vr-register {
-  background: #171717;
-  color: white;
-  border: 1px solid #d4af37;
-  border-radius: 16px;
-  padding: 22px;
-  margin: 20px 0;
-  font-family: Arial, sans-serif;
-}
-.vr-register h2 {
-  color: #d4af37;
-  text-align: center;
-}
-.vr-register input {
-  box-sizing: border-box;
-  width: 100%;
-  padding: 13px;
-  margin: 8px 0;
-  border-radius: 8px;
-  border: 1px solid #b89532;
-  background: #252525;
-  color: white;
-}
-.vr-register button {
-  width: 100%;
-  padding: 13px;
-  margin-top: 10px;
-  background: #d4af37;
-  color: #111;
-  font-weight: bold;
-  border: none;
-  border-radius: 8px;
-}
-.vr-register small {
-  color: #ccc;
-}
-</style>
-
-<section class="vr-register">
-  <h2>CREATE YOUR ACCOUNT</h2>
-  <p>Join VR PREDICTOR</p>
-
-  <label for="vr-phone">Phone number</label>
-  <input id="vr-phone" type="tel"
-    placeholder="+254 7XX XXX XXX"
-    autocomplete="tel">
-
-  <button type="button" onclick="vrSendRealCode()">
-    SEND VERIFICATION CODE
-  </button>
-
-  <div id="vr-otp-area" hidden>
-    <label for="vr-otp">SMS verification code</label>
-    <input id="vr-otp" type="text"
-      inputmode="numeric"
-      maxlength="6"
-      placeholder="Enter your 6-digit code">
-    <button type="button" onclick="vrVerifyRealCode()">
-      VERIFY NUMBER
-    </button>
-  </div>
-
-  <p id="vr-register-message" role="status"></p>
-  <small>This is a demonstration screen. No real SMS is sent or verified yet.</small>
-</section>
-
-<script>
-function vrRequestCode() {
-  const phone = document.getElementById('vr-phone').value.trim();
-  const message = document.getElementById('vr-register-message');
-
-  if (!/^\+?[0-9\s-]{9,16}$/.test(phone)) {
-    message.textContent = 'Please enter a valid phone number.';
-    return;
-  }
-
-  document.getElementById('vr-otp-area').hidden = false;
-  message.textContent =
-    'Registration screen ready. Real SMS delivery requires a secure backend.';
-}
-
-
-  document.getElementById('vr-register-message').textContent =
-    'Real verification is not connected yet. Please wait for backend integration.';
-}
-</script>
-
-<!-- VR PREDICTOR FIREBASE PHONE AUTHENTICATION -->
-<script type="module">
-import { initializeApp } from
-  "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
-
-import {
-  getAuth,
-  RecaptchaVerifier,
-  signInWithPhoneNumber
-} from
-  "https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js";
-
-// Replace these placeholders with your Firebase Web App Config.
-const firebaseConfig = {
-  apiKey: "apiKey",
-  authDomain: "authDomain",
-  projectId: "projectId",
-  storageBucket: "storageBucket",
-  messagingSenderId: "messagingSenderId",
-  appId: "appId"
-};
-
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-
-let confirmationResult = null;
-let recaptchaVerifier = null;
-
-window.vrSendRealCode = async function () {
-  const phone = document.getElementById("vr-phone").value.trim();
-  const message = document.getElementById("vr-register-message");
-
-  if (!/^\+[1-9]\d{7,14}$/.test(phone)) {
-    message.textContent =
-      "Enter your number with country code, e.g. +2547XXXXXXXX.";
-    return;
-  }
-
-  try {
-    if (!recaptchaVerifier) {
-      recaptchaVerifier = new RecaptchaVerifier(
-        auth,
-        "vr-recaptcha-container",
-        { size: "normal" }
-      );
-      await recaptchaVerifier.render();
-    }
-
-    confirmationResult = await signInWithPhoneNumber(
-      auth, phone, recaptchaVerifier
-    );
-
-    document.getElementById("vr-otp-area").hidden = false;
-    message.textContent = "Verification SMS sent.";
-  } catch (error) {
-    console.error(error);
-    message.textContent =
-      "Could not send SMS. Check configuration and Firebase settings.";
-    if (recaptchaVerifier) {
-      await recaptchaVerifier.clear();
-      recaptchaVerifier = null;
-    }
-  }
-};
-
-window.vrVerifyRealCode = async function () {
-  const code = document.getElementById("vr-otp").value.trim();
-  const message = document.getElementById("vr-register-message");
-
-  if (!confirmationResult || !/^\d{6}$/.test(code)) {
-    message.textContent = "Enter the six-digit SMS code.";
-    return;
-  }
-
-  try {
-    const result = await confirmationResult.confirm(code);
-    message.textContent =
-      "Phone verified. Your account is authenticated.";
-    console.log("Authenticated user:", result.user.uid);
-  } catch (error) {
-    console.error(error);
-    message.textContent =
-      "Verification failed. Check the code and try again.";
-  }
-};
-</script>
-
-<div id="vr-recaptcha-container"></div>
-<!-- END FIREBASE PHONE AUTHENTICATION -->
-
-
-</body>
-</html>
+const avatar = document.getElementById('avatar');  
+const photoInput = document.getElementById('photoInput');  
+const displayName = document.getElementById('displayName');  
+const initials = document.getElementById('avatarInitials');  
+  
+function setName(name) {  
+  const clean = name.trim().slice(0, 40);  
+  if (!clean) return;  
+  localStorage.setItem('vrProfileName', clean);  
+  displayName.textContent = clean;  
+  const letters = clean.split(/\s+/).slice(0,2).map(part => part[0]).join('').toUpperCase();  
+  initials.textContent = letters || 'VR';  
+}  
+const savedName = localStorage.getItem('vrProfileName');  
+if (savedName) setName(savedName);  
+  
+function showSavedPhoto(dataUrl) {  
+  avatar.innerHTML = '';  
+  const image = document.createElement('img');  
+  image.alt = 'Profile photo';  
+  image.src = dataUrl;  
+  avatar.appendChild(image);  
+}  
+const savedPhoto = localStorage.getItem('vrProfilePhoto');  
+if (savedPhoto) showSavedPhoto(savedPhoto);  
+  
+photoInput.addEventListener('change', () => {  
+  const file = photoInput.files && photoInput.files[0];  
+  if (!file) return;  
+  if (!file.type.startsWith('image/')) {  
+    alert('Please choose an image file.');  
+    photoInput.value = '';  
+    return;  
+  }  
+  if (file.size > 2 * 1024 * 1024) {  
+    alert('Please choose an image smaller than 2 MB.');  
+    photoInput.value = '';  
+    return;  
+  }  
+  const reader = new FileReader();  
+  reader.onload = event => {  
+    try {  
+      localStorage.setItem('vrProfilePhoto', event.target.result);  
+      showSavedPhoto(event.target.result);  
+    } catch (error) {  
+      alert('This photo could not be saved in this browser. Try a smaller image.');  
+    }  
+  };  
+  reader.readAsDataURL(file);  
+});  
+document.getElementById('editName').addEventListener('click', () => {  
+  const current = localStorage.getItem('vrProfileName') || '';  
+  const next = prompt('Enter the name to show on your profile:', current);  
+  if (next !== null) setName(next);  
+});  
+document.getElementById('removePhoto').addEventListener('click', () => {  
+  localStorage.removeItem('vrProfilePhoto');  
+  avatar.innerHTML = '<span id="avatarInitials">VR</span>';  
+  const saved = localStorage.getItem('vrProfileName');  
+  const letters = saved ? saved.split(/\s+/).slice(0,2).map(part => part[0]).join('').toUpperCase() : 'VR';  
+  document.getElementById('avatarInitials').textContent = letters || 'VR';  
+  photoInput.value = '';  
+});  
+  
+if ('serviceWorker' in navigator) {  
+  window.addEventListener('load', () => { navigator.serviceWorker.register('./service-worker.js').catch(() => {}); });  
+}  
+  
+let language = 'en';  
+document.getElementById('languageToggle').addEventListener('click', () => {  
+  language = language === 'en' ? 'sw' : 'en';  
+  document.documentElement.lang = language;  
+  document.querySelectorAll('[data-en][data-sw]').forEach(element => {  
+    element.textContent = element.dataset[language];  
+  });  
+  document.getElementById('languageToggle').textContent = language === 'en' ? 'Kiswahili' : 'English';  
+  document.getElementById('languageValue').textContent = language === 'en' ? 'English' : 'Kiswahili';  
+});  
+</script>  </body>  
+</html>  
+Is it this?
