@@ -219,6 +219,31 @@ function vrShow(section) {
   const selected = document.getElementById('vr-' + section);
   if (selected) selected.classList.add('active');
 }
+const photoUpload = document.getElementById("vr-photo-upload");
+
+photoUpload.addEventListener("change", function () {
+  const file = this.files[0];
+
+  if (!file) return;
+
+  if (!file.type.startsWith("image/")) {
+    alert("Please select an image.");
+    return;
+  }
+
+  const reader = new FileReader();
+
+  reader.onload = function (event) {
+    const photo = document.getElementById("vr-profile-photo");
+    const avatarText = document.getElementById("vr-avatar-text");
+
+    photo.src = event.target.result;
+    photo.hidden = false;
+    avatarText.hidden = true;
+  };
+
+  reader.readAsDataURL(file);
+});
 </script>
 .vr-profile-card {
   background: #171717;
